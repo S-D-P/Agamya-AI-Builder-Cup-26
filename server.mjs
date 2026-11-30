@@ -28,6 +28,7 @@ if (cfg.processRole !== "api") {
   }
 }
 
+
 let stopping = false;
 async function shutdown(signal) {
   if (stopping) return;
